@@ -1,0 +1,71 @@
+1. git init -b main
+Initializes a new local Git repository and starts it on the `main` branch.
+
+2. git config --local user.name "Local User"
+Sets a neutral repository-local author name for all commits in this repository.
+
+3. git config --local user.email "local@example.com"
+Sets a neutral repository-local author email for all commits in this repository.
+
+4. git add index.html about.html
+Stages the starting HTML files so they can be saved in the first commit.
+
+5. git commit -m "Initial project setup"
+Creates the first commit that records the original project files.
+
+6. git add index.html
+Stages the updated home page after modifying the file.
+
+7. git commit -m "Update home page content"
+Creates the second commit required after editing one HTML file.
+
+8. git branch feature
+Creates a new branch named `feature`.
+
+9. git switch feature
+Moves the working branch from `main` to `feature`.
+
+10. git branch --show-current
+Shows the current branch name to confirm that the repository is on `feature`.
+
+11. git add about.html
+Stages the file changed on the `feature` branch.
+
+12. git commit -m "Add feature branch update"
+Saves the feature-branch change in Git history.
+
+13. git switch main
+Returns from the `feature` branch to the `main` branch.
+
+14. git merge feature
+Merges the committed `feature` branch work into `main`.
+
+15. git log --oneline --graph --decorate --all
+Displays the repository history with branch pointers and commits.
+
+16. git add .gitignore
+Stages the `.gitignore` file after adding ignore rules.
+
+17. git commit -m "Add gitignore rules"
+Records the ignore configuration in the repository history.
+
+18. git status --short --ignored
+Shows repository state and confirms that ignored files and folders are excluded.
+
+19. git add about.html
+Stages the temporary change used to demonstrate undoing the latest commit.
+
+20. git commit -m "Add temporary undo content"
+Creates the extra commit required before performing the undo operation.
+
+21. git revert --no-edit HEAD
+Undoes the latest commit by creating a new revert commit while preserving history.
+
+22. git log --oneline --graph --decorate -n 5
+Shows the most recent commits after the undo step.
+
+23. git remote add origin git@github.com:roy2026x/sga.git
+Connects the local repository to the new public GitHub repository over SSH.
+
+24. git push -u origin main
+Publishes the complete repository history to GitHub and sets the upstream branch.
